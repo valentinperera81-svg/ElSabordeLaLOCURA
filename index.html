@@ -1,0 +1,312 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El Sabor de la Locura</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff5e6;
+    color: #241b16;
+}
+
+/* ENCABEZADO */
+header {
+    background: #c62820;
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #ffcf35;
+}
+
+.redes a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    font-size: 20px;
+}
+
+/* PORTADA */
+.portada {
+    background: #281c17;
+    color: white;
+    padding: 65px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.portada h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.portada h1 span {
+    color: #ffca28;
+}
+
+.portada p {
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+.portada .hamburguesa {
+    font-size: 150px;
+}
+
+.boton {
+    display: inline-block;
+    background: #ffca28;
+    color: #241b16;
+    padding: 14px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* MENU */
+.menu {
+    padding: 55px 7%;
+    text-align: center;
+}
+
+.menu h2 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.menu > p {
+    color: #66564c;
+    margin-bottom: 30px;
+}
+
+.productos {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.producto {
+    background: white;
+    width: 280px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px #0002;
+    padding-bottom: 20px;
+}
+
+.foto {
+    background: #ffdfa0;
+    font-size: 90px;
+    padding: 25px;
+}
+
+.producto h3 {
+    font-size: 22px;
+    margin: 18px 5px;
+}
+
+.producto p {
+    color: #66564c;
+    margin-bottom: 15px;
+}
+
+.precio {
+    color: #c62820;
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.comprar {
+    display: inline-block;
+    background: #c62820;
+    color: white;
+    padding: 11px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* PIE DE PAGINA */
+footer {
+    background: #241b16;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+footer p {
+    margin: 10px;
+}
+
+footer strong {
+    color: #ffca28;
+}
+
+/* CELULARES */
+@media (max-width: 650px) {
+    .portada {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .portada h1 {
+        font-size: 35px;
+    }
+
+    .portada .hamburguesa {
+        font-size: 100px;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .productos {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ENCABEZADO -->
+<header>
+    <div class="logo">
+        🍔 EL SABOR <span>DE LA LOCURA</span>
+    </div>
+
+    <div class="redes">
+        <a href="#">▶</a>
+        <a href="#">◎</a>
+        <a href="#">in</a>
+    </div>
+</header>
+
+<!-- PORTADA -->
+<section class="portada">
+
+    <div>
+        <h1>¡Las mejores promos de la <span>zona!</span></h1>
+
+        <p>
+            No te quedes sin la tuya.
+            ¡Disfrutá del mejor sabor!
+        </p>
+
+        <a href="#menu" class="boton">
+            VER PROMOCIONES
+        </a>
+    </div>
+
+    <div class="hamburguesa">
+        🍔
+    </div>
+
+</section>
+
+<!-- MENU DE HAMBURGUESAS -->
+<section class="menu" id="menu">
+
+    <h2>NUESTRO MENÚ</h2>
+
+    <p>Elegí tu hamburguesa favorita</p>
+
+    <div class="productos">
+
+        <!-- HAMBURGUESA CLASICA -->
+        <div class="producto">
+
+            <div class="foto">🍔</div>
+
+            <h3>Hamburguesa clásica</h3>
+
+            <p>La de siempre, llena de sabor.</p>
+
+            <div class="precio">$280</div>
+
+            <a class="comprar"
+            href="https://wa.me/59899909091">
+                COMPRAR
+            </a>
+
+        </div>
+
+        <!-- HAMBURGUESA DOBLE -->
+        <div class="producto">
+
+            <div class="foto">🍔🍔</div>
+
+            <h3>Hamburguesa doble</h3>
+
+            <p>Más hamburguesa, más sabor.</p>
+
+            <div class="precio">$320</div>
+
+            <a class="comprar"
+            href="https://wa.me/59899909091">
+                COMPRAR
+            </a>
+
+        </div>
+
+        <!-- HAMBURGUESA CON FRITAS -->
+        <div class="producto">
+
+            <div class="foto">🍔🍟</div>
+
+            <h3>Hamburguesa con fritas</h3>
+
+            <p>Una combinación que nunca falla.</p>
+
+            <div class="precio">$250</div>
+
+            <a class="comprar"
+            href="https://wa.me/59899909091">
+                COMPRAR
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACTO -->
+<footer>
+
+    <p>📱 <strong>099 909 091</strong></p>
+
+    <p>📍 San Jacinto</p>
+
+    <p>EL SABOR DE LA LOCURA</p>
+
+</footer>
+
+</body>
+</html>
